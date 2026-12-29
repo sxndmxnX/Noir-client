@@ -1,7 +1,9 @@
 This is the repo associated with the userscript NOIR for starblast.io.
 the files in this repo are mainly for the userscript itself, or going to be related to the clients' release; not stuff that needs to be pulled to the script lmao. I'm not using github to pull important things as its too mainstream and would be too easy to steal/repurpose.
 
-#NOTICE: 
+
+NOTICE: 
+
 
 due to starblast completely rewriting the game client's code, I'm suspending the development of new features until i can see what has been patched to server auth and what can still be modified. 
 
