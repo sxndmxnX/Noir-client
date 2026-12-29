@@ -5,7 +5,7 @@ the files in this repo are mainly for the userscript itself, or going to be rela
 NOTICE: 
 
 
-due to starblast completely rewriting the game client's code, I'm suspending the development of new features until i can see what has been patched to server auth and what can still be modified. 
+due to starblast completely rewriting the game client's code, I'm suspending the development of new features until i can see what has been patched to server auth and what can still be modified, also while i repair all the modules that rely on old ocde patterns (its almost all of them lmao). 
 
 
 The features that have been moved to serverside auth are:
